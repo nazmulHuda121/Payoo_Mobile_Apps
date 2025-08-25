@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- tailwind && daisy ui cdn -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Payoo Mobile Apps</title>
+  </head>
+  <body
+    class="bg-[#F4F5F7] h-[100vh] flex flex-col justify-center items-center"
+  >
+    <div
+      class="w-[300px] h-[130px] bg-[url(./assets/bg.png)] bg-cover flex justify-center items-center"
+    >
+      <img src="./assets/Group.png" alt="logo" />
+    </div>
+    <form action="#" class="max-w-[400px] bg-white p-10 rounded-[24px]">
+      <div>
+        <label for="" class="font-semibold">Mobile Number</label>
+        <input
+          type="text"
+          placeholder="Enter your mobile number"
+          id="mobile"
+          class="input bg-[#F4F5F7] rounded-[32px] my-4"
+        />
+      </div>
+      <div>
+        <label for="" class="font-semibold">4 Digit Pin</label>
+        <input
+          type="text"
+          placeholder="Enter 4 digit"
+          id="pin"
+          class="input bg-[#F4F5F7] rounded-[32px] my-4"
+        />
+      </div>
+      <button
+        class="btn bg-[#0874F2] text-white rounded-[32px] w-full"
+        id="loginButton"
+      >
+        Login
+      </button>
+    </form>
+    <!-- script file connection -->
+    <script src="./script.js"></script>
+  </body>
+</html>
